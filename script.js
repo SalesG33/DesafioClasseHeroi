@@ -9,7 +9,7 @@ class hero {
     let arma = '';
 
     switch (this.classe) {
-      case ',ago':
+      case 'mago':
         arma = 'magia';
         break;
       case 'guerreiro':
@@ -20,6 +20,7 @@ class hero {
         break;
       case 'ninja':
         arma = 'shuriken';
+        break;
       default:
         arma = 'punhos';
     }
